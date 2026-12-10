@@ -2,6 +2,18 @@
 
 TienKung-Lab 的 Unitree G1 29 自由度适配。腿部策略输出 12 路动作，腰和双臂由固定姿态控制。当前训练配方为 v9 的中速直行版本。
 
+## 训练后回放
+
+以下片段使用续训至第 15000 轮的策略，在 MuJoCo 平地仿真中录制。三组均给定零侧向速度和零偏航角速度。画面中的速度为指令值。
+
+| 低速直行 · 0.10 m/s | 中速直行 · 0.35 m/s |
+| --- | --- |
+| ![G1 以 0.10 m/s 指令起步并直行](docs/media/g1-v9-vx010.gif) | ![G1 以 0.35 m/s 指令直行](docs/media/g1-v9-vx035.gif) |
+
+**起步与停车** · 前进指令从 0 提升到 0.10 m/s，再归零。
+
+![G1 从零指令起步到 0.10 m/s 再停车](docs/media/g1-v9-start-stop.gif)
+
 ## 环境
 
 验证环境为 Python 3.10、PyTorch 2.5.1+cu118、Isaac Sim 4.5、Isaac Lab 2.1 和 MuJoCo 3.3.2。在已安装 Isaac Sim / Isaac Lab 的 Python 环境里，从仓库根目录执行：
