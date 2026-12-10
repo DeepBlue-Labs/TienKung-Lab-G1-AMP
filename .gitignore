@@ -1,0 +1,11 @@
+*.egg-info
+*.pyc
+.vscode
+outputs
+logs
+run_bash.sh
+wandb
+MUJOCO_LOG.TXT
+.history
+/legged_lab/assets/g1_29dof/usd/
+/legged_lab/assets/g1_29dof/interface_smoke.json
